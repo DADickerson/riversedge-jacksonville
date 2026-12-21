@@ -1,0 +1,628 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/rivers-logo-head.png",
+                "alt": "RiversEdge Jacksonville"
+            },
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Live",
+                            "url": "{{page:live}}"
+                        }
+                    },
+                    "css_class": "uk-text-primary"
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Parks",
+                            "url": "{{page:parks}}"
+                        }
+                    },
+                    "css_class": "uk-text-primary"
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact",
+                            "url": "{{page:contact}}"
+                        }
+                    },
+                    "css_class": "uk-button uk-button-secondary"
+                }
+            ]
+        },
+        "footer": {
+            "image": {
+                "$img": "images/river-logo-bottom.png",
+                "alt": ""
+            },
+            "items": [
+                {
+                    "link_url": "https://www.instagram.com/riversedgejax/",
+                    "image": {
+                        "$img": "images/insta-logo.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "link_url": "https://twitter.com/riversedgejax",
+                    "image": {
+                        "$img": "images/twitter-logo.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "link_url": " https://www.linkedin.com/company/riversedgejax/",
+                    "image": {
+                        "$img": "images/linkedin-logo.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "link_url": "https://www.facebook.com/riversedgejax",
+                    "image": {
+                        "$img": "images/facebook-logo.png",
+                        "alt": ""
+                    }
+                }
+            ],
+            "text": "<a href=\"mailto:riversedge@phccap.com\" style=\"color: #fff;\">riversedge@phccap.com</a> | <a href=\"tel:214-389-0810\" style=\"color: #fff;\">214-389-0810</a>",
+            "image_2": {
+                "$img": "images/map.png",
+                "alt": ""
+            },
+            "text_2": "Website design and development by <a href=\"https://frankelagency.com\" style=\"color:#fff;\" target=\"outside\">Frankel</a>",
+            "items_2": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Home",
+                            "url": "{{page:index}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Live",
+                            "url": "{{page:live}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Parks",
+                            "url": "{{page:parks}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "RiversEdge is a riverfront community on the St. Johns River in Jacksonville, Florida. Explore the vision, the homes and the parks.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "slideshow",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/RE_View.jpg",
+                                "alt": "riversedge"
+                            },
+                            "heading": "<i>Reimagining...</i>",
+                            "heading_2": "Life on the St. Johns",
+                            "text": "This is RiversEdge, the new heart and soul of downtown Jacksonville. And it’s turning the Southbank’s blank canvas into a stunning masterpiece.",
+                            "image_2": {
+                                "$img": "images/arrow-landing.png",
+                                "alt": ""
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "welcome",
+                    "background_image": {
+                        "$img": "images/splash.png",
+                        "alt": ""
+                    },
+                    "heading": "Welcome",
+                    "text": "to RiversEdge",
+                    "image": {
+                        "$img": "images/welcome-temp.jpg",
+                        "alt": ""
+                    },
+                    "text_2": "<p>RiversEdge is transforming the Southbank of the St. Johns River into a waterfront destination where shoppers, restaurant goers, boaters, residents, hotel guests, and the Jacksonville community can come together. It is where four public parks filled with interactive sculptures and landmark works of art seamlessly blend with luxury apartments, townhomes, condominiums, retail and office space, and one of the largest marinas on the St. Johns. No matter how many times you visit, RiversEdge delivers new and surprising experiences. It’s the place the people of Jacksonville have been longing for.</p>",
+                    "text_3": "<strong>Take a deeper dive into Jacksonville’s most exciting new development by downloading our Vision Book.</strong>",
+                    "link": {
+                        "$link": {
+                            "title": "Download the Vision Book",
+                            "url": "{{asset:Vision-Book.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "project_highlights",
+                    "background_image": {
+                        "$img": "images/bg-highlights.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Project Highlights",
+                    "items": [
+                        {
+                            "heading": "34+",
+                            "text": "total acreage"
+                        },
+                        {
+                            "heading": "200,000",
+                            "text": "sqft of developable office space"
+                        },
+                        {
+                            "heading": "120,000+",
+                            "text": "sqft of developable retail space"
+                        },
+                        {
+                            "heading": "750+",
+                            "text": "class a multi-family units"
+                        },
+                        {
+                            "heading": "200",
+                            "text": "boutique hotel rooms"
+                        },
+                        {
+                            "heading": "200",
+                            "text": "luxury condo units"
+                        },
+                        {
+                            "heading": "125",
+                            "text": "slip marina"
+                        },
+                        {
+                            "heading": "1+",
+                            "text": "mile of riverwalk & trails"
+                        },
+                        {
+                            "heading": "4",
+                            "text": "public parks<br />(3.5 acres)"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "section",
+                    "background_image": {
+                        "$img": "images/landing-banner.jpg",
+                        "alt": ""
+                    },
+                    "text": "So Much to See, Do And",
+                    "heading": "Experience"
+                },
+                {
+                    "acf_fc_layout": "the_parks",
+                    "heading": "The Parks",
+                    "text": "RiversEdge is bringing four world-class parks to the Southbank, inviting people from every generation to relax, play, exercise, and find wonder.",
+                    "link_url": "#",
+                    "link_url_2": "#",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/the-parks1.jpg",
+                                "alt": ""
+                            },
+                            "text": "Fitness Park",
+                            "text_2": "<p>Get active at Fitness Park, a dynamic space with state-of-the-art workout equipment and playgrounds for kids of all ages.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/the-parks2.jpg",
+                                "alt": ""
+                            },
+                            "text": "Northwest Park",
+                            "text_2": "<p>Fun for all ages, Northwest Park features play spaces designed for the whole family and interactive art pieces to look upon.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/the-parks3.jpg",
+                                "alt": ""
+                            },
+                            "text": "Central Park",
+                            "text_2": "<p>A riverside gathering place for artistic flair, Central Park is home to stunning sculptures and open spaces that bring the community together.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/the-parks4.jpg",
+                                "alt": ""
+                            },
+                            "text": "Marshfront Park",
+                            "text_2": "<p>Take a stroll through nature at Marshfront Park, where lush landscapes and walking paths make it the perfect spot to enjoy a picnic.</p>"
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Learn More",
+                            "url": "{{page:parks}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "section_2"
+                },
+                {
+                    "acf_fc_layout": "itinerary",
+                    "background_image": {
+                        "$img": "images/bg-rsvp-living.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Living at the Edge",
+                    "text": "Live where the excitement happens. The Toll Brothers at RiversEdge offer a community of luxury townhomes with truly spacious home designs, riverfront views, rooftop terraces, 2-car garages, and doorstep access to the Southbank Riverwalk Extension.",
+                    "text_2": "<p><a href=\"{{page:live}}\" class=\"uk-button uk-button-secondary\">Learn More</a></p>",
+                    "items": [
+                        {
+                            "css_class": "uk-width-2-5@m uk-width-1-2",
+                            "image": {
+                                "$img": "images/landing-grid1.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "css_class": "uk-width-expand",
+                            "image": {
+                                "$img": "images/gallery03.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/photo-body2.jpg",
+                        "alt": ""
+                    },
+                    "items_2": [
+                        {
+                            "heading": "Shop",
+                            "text": "Retailers have over 120,000 square feet of space to build their business along the popular Jacksonville Riverwalk."
+                        },
+                        {
+                            "heading": "Dine",
+                            "text": "Restaurants will provide their guests some of the best views of downtown Jacksonville."
+                        },
+                        {
+                            "heading": "Work",
+                            "text": "Over 200,000 square feet of office space allows companies to give their employees a vibrant, inspiring place to work."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "jacksonville",
+                    "background_image": {
+                        "$img": "images/background-splash.png",
+                        "alt": ""
+                    },
+                    "text": "Created in Partnership with the City of",
+                    "heading": "Jacksonville",
+                    "text_2": "<p>Bringing a development of this size and scope to life is only possible through tremendous collaboration between the City of Jacksonville Downtown Investment Authority (DIA) and Preston Hollow Community Capital, owner and developer of RiversEdge. This partnership ensures the city’s vision to extend the Southbank Riverwalk project into a bustling hub for the people of Jacksonville.</p> <p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-secondary\">Contact</a></p>",
+                    "image": {
+                        "$img": "images/jacksonville.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "preston_hollow",
+                    "image": {
+                        "$img": "images/PrestonHollow-LogoSuite.png",
+                        "alt": ""
+                    },
+                    "text": "Preston Hollow Community Capital",
+                    "text_2": "<p>As the owner and developer of RiversEdge, Preston Hollow Community Capital continues its mission to finance solutions that have significant community impact. They have invested in projects all over the country with the goal of making a social and economic difference. Preston Hollow Community Capital is proud to collaborate with the City of Jacksonville on RiversEdge.</p> <p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-secondary\">Contact</a></p>"
+                }
+            ]
+        },
+        "contact": {
+            "title": "Contact",
+            "slug": "contact",
+            "type": "page",
+            "excerpt": "Contact the RiversEdge Jacksonville team with questions or download the Vision Book.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "container"
+                },
+                {
+                    "acf_fc_layout": "content",
+                    "heading": "Contact",
+                    "heading_2": "Get in Touch",
+                    "text": "<p>Interested in living, leasing, dining or doing business at RiversEdge? Send us a note and our team will get back to you.</p> <p><strong>Email</strong><br><a href=\"mailto:riversedge@phccap.com\">riversedge@phccap.com</a></p> <p><strong>Phone</strong><br><a href=\"tel:214-389-0810\">214-389-0810</a></p>",
+                    "link": {
+                        "$link": {
+                            "title": "Download the Vision Book",
+                            "url": "{{asset:Vision-Book.pdf}}"
+                        }
+                    }
+                }
+            ]
+        },
+        "live": {
+            "title": "Live",
+            "slug": "live",
+            "type": "page",
+            "excerpt": "Live at RiversEdge: Toll Brothers townhomes on the St. Johns River in Jacksonville, Florida.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "slideshow_2",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/live-hero.jpg",
+                                "alt": "riversedge"
+                            },
+                            "css_class": "uk-position-center-left uk-width-1-1",
+                            "heading": "Live at<br />RiversEdge",
+                            "image_2": {
+                                "$img": "images/arrow-landing.png",
+                                "alt": ""
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "welcome_2",
+                    "heading": "Luxury Townhomes in Jacksonville, FL",
+                    "text": "Explore the possibilities with Toll Brothers at RiversEdge. Toll Brothers luxury townhomes have the space and first-rate views you’ll want to see every day. On the banks of the St. Johns River, find 3-story floor plans with wonderful personalization options, 2-car garages, optional elevators, rooftop terraces—all within walking distance to the scenic Southbank Riverwalk. Experience your dream lifestyle with convenient access to walking paths, trending restaurants, shopping districts, and outdoor recreation.",
+                    "link": {
+                        "$link": {
+                            "title": "View Models",
+                            "url": "#modals"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "video_url": "{{asset:images/riversedge-toll-brothers.mp4}}"
+                },
+                {
+                    "acf_fc_layout": "content_3",
+                    "heading": "This Is<br />Life on the St. Johns",
+                    "text": "Discover the luxury and elegance waiting for you at RiversEdge, with stunning townhomes by Toll Brothers. Contact us today to explore these beautifully crafted residences and find your perfect home in this vibrant riverfront community where you can enjoy Life on the St. Johns.",
+                    "text_2": "Email us at <a href=\"mailto:FLOnlineSales@TolBrothers.com\">FLOnlineSales@TolBrothers.com</a> or give us a call at <a href=\"tel:8448717466\">844-871-7466</a>.",
+                    "cards": [
+                        {
+                            "css_class": "uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-left",
+                            "text": "Luxury Residences",
+                            "text_2": "<p>From 1,800+ square feet to all-access rooftop terraces on every townhome, luxury lives at RiversEdge. You get the best of both worlds—indoor-outdoor living, all while being close to everything downtown Jacksonville has to offer.</p>",
+                            "css_class_2": "uk-width-expand@m uk-flex-first@m",
+                            "image": {
+                                "$img": "images/live-photo01.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "css_class": "uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-right",
+                            "text": "Waterfront Views",
+                            "text_2": "<p>What could be better than waking up to the St. Johns River every morning? The ability to take relaxing walks along the river’s edge at any time of day.</p>",
+                            "css_class_2": "uk-width-expand@m",
+                            "image": {
+                                "$img": "images/live-photo02.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "cards_2": [
+                        {
+                            "css_class": "uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-left",
+                            "text": "Walkability",
+                            "text_2": "<p>Stroll from the Southbank Riverwalk Extension to anywhere you like—the kayak launch, marina, restaurants, shops, and parks.</p>",
+                            "css_class_2": "uk-width-expand@m uk-flex-first@m",
+                            "image": {
+                                "$img": "images/live-photo03.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "css_class": "uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-right",
+                            "text": "Community",
+                            "text_2": "<p>Community is all around you. The neighbors you pass on your walks, the vibrant community events happening in Jacksonville, and the lively atmosphere make RiversEdge an exciting place to live.</p>",
+                            "css_class_2": "uk-width-expand@m",
+                            "image": {
+                                "$img": "images/live-photo04.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "text_3": "Low-Maintenance Living",
+                    "text_4": "<p>Spend less time on upkeep and more time enjoying your lifestyle. With exterior maintenance handled for you, seamless open-concept floor plans, optional elevators, and private 2-car garages, you can truly focus on what matters most.</p>",
+                    "image": {
+                        "$img": "images/live-photo05.jpg",
+                        "alt": ""
+                    },
+                    "link": {
+                        "$link": {
+                            "title": "Learn More",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                }
+            ]
+        },
+        "parks": {
+            "title": "Parks",
+            "slug": "parks",
+            "type": "page",
+            "excerpt": "Explore the four riverfront parks planned for RiversEdge on the St. Johns River in Jacksonville, Florida.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "slideshow_2",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/parks-hero.jpg",
+                                "alt": "riversedge"
+                            },
+                            "css_class": "uk-position-center-left uk-width-1-1 uk-width-1-2@m",
+                            "heading": "The Four<br />Unique Parks<br />of RiversEdge",
+                            "image_2": {
+                                "$img": "images/arrow-landing.png",
+                                "alt": ""
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "welcome_3",
+                    "heading": "Explore Spaces for Wonder, Play, Relaxation, and Fitness",
+                    "text": "At RiversEdge, our parks come alive with vibrant community activities that invite residents to engage and connect. Picture yourself participating in energizing dance classes on the lawn, enjoying after-work picnics with a sunset view, or gathering friends for cozy movie nights beneath the stars. These experiences unfold across our four beautifully designed parks, each offering unique spaces and opportunities for connection."
+                },
+                {
+                    "acf_fc_layout": "content_4",
+                    "cards": [
+                        {
+                            "css_class": "uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-left",
+                            "text": "Central Park",
+                            "text_2": "<p>As the crown jewel of RiversEdge, Central Park brings the community together. Located directly along the riverfront, Central Park was designed in partnership with the world-renowned architectural and artistry group, THEVERYMANY. It features a pavilion/amphitheater, an open-space event lawn, an adjacent plaza area, several walking paths, shady trees, ample seating, and a dynamic, transformative sculpture that offers unique perspectives to the community around it.</p>",
+                            "css_class_2": "uk-width-expand@m uk-flex-first@m",
+                            "image": {
+                                "$img": "images/parks-photo01.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "css_class": "uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-right",
+                            "text": "Northwest Park",
+                            "text_2": "<p>Positioned at the top corner of the property, Northwest Park offers families a fun and leisurely experience with a combination of durable synthetic turf, swings, and bike racks. Anchoring the park is a vibrant, interactive art piece by Anaisa Franco, which offers comfort and encourages fun, healthy play.</p> <p> <a href=\"https://www.anaisafranco.com\" target=\"_blank\">Explore the artistry of Anaisa Franco</a> </p>",
+                            "css_class_2": "uk-width-expand@m",
+                            "image": {
+                                "$img": "images/parks-photo02.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "cards_2": [
+                        {
+                            "css_class": "uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-left",
+                            "text": "Marshfront Park",
+                            "text_2": "<p>Take a stroll through the Discovery Path at Marshfront Park, which winds through native plants and a beautiful herbal garden. There are also many uniquely shaped landscape forms that are not only visually appealing but provide an excellent spot to sit and rest. The middle of the park consists of a synthetic lawn perfect for families and kids to gather and play. Marshfront Park offers ample shade as well as access to a trail through an adjacent wooded area.</p>",
+                            "css_class_2": "uk-width-expand@m uk-flex-first@m",
+                            "height": "625",
+                            "image": {
+                                "$img": "images/parks-photo03.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "css_class": "uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-right",
+                            "text": "Fitness Park",
+                            "text_2": "<p>The Fitness Park is all about health and fun, with two playgrounds and a separate section for working out. The Big Heart area is for kids aged 5 to 12 and includes a carousel, huge swings, and a climbing zone. The Little Heart is for those 2 to 5 years old and has kids’ swings, a peekaboo tunnel, and a Playfair structure with slides. Fitness-minded adults will have state-of-the-art equipment like an arm bike, flex wheel, sit-up bench, and climbing stairs.</p>",
+                            "css_class_2": "uk-width-expand@m",
+                            "height": "675",
+                            "image": {
+                                "$img": "images/parks-photo04.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "heading": "Walk Along the<br />Marsh Boardwalk",
+                    "text": "From Marshfront Park to Fitness Park is a boardwalk that stretches 1,500 feet. On their walk, visitors might spot various wildlife native to Jacksonville and stunning views of the wetlands below. If you’re looking for a scenic walk or a jog, the Marsh Boardwalk is the perfect route to enjoy our natural environment and stay active."
+                },
+                {
+                    "acf_fc_layout": "welcome_4",
+                    "heading": "Partner with Us<br />for Events",
+                    "text": "Are you interested in hosting a one-time event, an annual celebration, or a regular activity at RiversEdge? We’d love to team up with you! Our parks provide the perfect backdrop for bringing communities together.",
+                    "text_2": "<p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-contrast\">Get in Touch</a></p>"
+                },
+                {
+                    "acf_fc_layout": "events",
+                    "heading": "See Upcoming Events",
+                    "text": "November 2025",
+                    "cards": [
+                        {
+                            "text": "<span class=\"font-secondary uk-text-italic\">November 15</span> | 7:30PM",
+                            "text_2": "Friday Night Concert",
+                            "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p> <p><a href=\"#\" class=\"uk-button uk-button-secondary\">Learn More</a></p>",
+                            "css_class": "uk-width-expand@m uk-flex-first@m",
+                            "image": {
+                                "$img": "images/event-photo01.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "text": "<span class=\"font-secondary uk-text-italic\">November 18</span> | 5:00PM",
+                            "text_2": "Monday TBA Event",
+                            "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p> <p><a href=\"#\" class=\"uk-button uk-button-secondary\">Learn More</a></p>",
+                            "css_class": "uk-width-expand@m",
+                            "image": {
+                                "$img": "images/event-photo02.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "text_2": "<span class=\"font-secondary uk-text-italic\">November 20</span> | 9:30AM",
+                    "text_3": "TBA at Fitness Park",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p> <p><a href=\"#\" class=\"uk-button uk-button-secondary\">Learn More</a></p>",
+                    "image": {
+                        "$img": "images/event-photo03.jpg",
+                        "alt": ""
+                    }
+                }
+            ]
+        },
+        "thank-you": {
+            "title": "Thank You",
+            "slug": "thank-you",
+            "type": "page",
+            "excerpt": "Thank you for contacting RiversEdge Jacksonville. Download the Vision Book or return to the homepage.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "container"
+                },
+                {
+                    "acf_fc_layout": "content_5",
+                    "heading": "Thank You",
+                    "text": "Thanks for reaching out! A member of the RiversEdge team will be in touch soon.",
+                    "text_2": "<p>In the meantime, take a deeper dive into Jacksonville&rsquo;s most exciting new development.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Download the Vision Book",
+                            "url": "{{asset:Vision-Book.pdf}}"
+                        }
+                    },
+                    "link_2": {
+                        "$link": {
+                            "title": "Back to Home",
+                            "url": "{{page:index}}"
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}

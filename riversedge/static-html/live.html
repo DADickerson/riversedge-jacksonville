@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<!--[if lt IE 7 ]><html class="ie ie6" lang="en"> <![endif]-->
+<!--[if IE 7 ]><html class="ie ie7" lang="en"> <![endif]-->
+<!--[if IE 8 ]><html class="ie ie8" lang="en"> <![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!--><html lang="en"> <!--<![endif]-->
+<head>
+	
+	<!-- Google Tag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-MPMLG6P');</script>
+	<!-- End Google Tag Manager -->
+
+	<!-- Basic Page Needs
+  	================================================== -->
+	<meta charset="utf-8">
+	<title>Live | RiversEdge Jacksonville</title>
+	<meta name="description" content="Live at RiversEdge: Toll Brothers townhomes on the St. Johns River in Jacksonville, Florida.">
+
+	<!-- Mobile Specific Metas
+  	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="shortcut icon" href="images/favicon.png">
+
+	<!-- CSS & Scripts
+  	================================================== -->
+  	<link rel="stylesheet" href="https://use.typekit.net/lbh8idx.css">
+  	<link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.13.0/css/all.css">
+    <link rel="stylesheet" href="css/uikit.min.css" /> 
+	<link rel="stylesheet" href="css/layout-new.css" />
+	<!-- font awesome arrow home -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+	<!-- font awesome arrow home -->
+		
+	<script type="text/javascript" src="js/jquery.js"></script>
+    <script type="text/javascript" src="js/uikit.min.js"></script>
+    <script type="text/javascript" src="js/uikit-icons.min.js"></script>
+	
+
+	
+
+</head>
+<body>
+	
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MPMLG6P"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div uk-sticky="media:@m">
+
+<!-- Header
+================================================== -->
+<div class="header" style="background-color:#fff;">
+	<div class="uk-container-alt">
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-expand">
+				<a href="index.html"><img src="images/rivers-logo-head.png" alt="RiversEdge Jacksonville" class="logo" /></a>
+			</div>
+			<div class="uk-width-auto">
+				<div class="uk-child-width-auto uk-flex-middle" uk-grid>
+					<div><a href="live.html" class="uk-text-primary">Live</a></div>
+					<div><a href="parks.html" class="uk-text-primary">Parks</a></div>
+					<div><a href="contact.html" class="uk-button uk-button-secondary">Contact</a></div>
+				</div>
+			</div>
+		</div>
+
+	</div><!-- container -->
+</div>
+
+
+<!-- Slideshow
+================================================== -->
+<div id="slideshow" class="slideshow uk-position-relative" uk-slideshow="min-height:550">
+	<ul class="uk-slideshow-items overlay">
+		<li>
+			<img src="images/live-hero.jpg" alt="riversedge" uk-cover>
+			<div class="hero-overlay"></div>
+			<div class="uk-position-center-left uk-width-1-1">
+				<div class="uk-container uk-container-large uk-text-contrast">
+					<h1 class="title">Live at<br />RiversEdge</h1>
+				</div>
+			</div>
+			
+			<div class="move uk-position-absolute uk-position-bottom-center uk-position-large uk-width-1-1 uk-text-center" uk-scrollspy="cls:uk-animation-fade; delay:500">
+				<img src="images/arrow-landing.png">
+			</div>	
+
+			<div class="uk-position-absolute uk-position-center-left uk-position-large" uk-scrollspy="cls:uk-animation-fade; delay:500" uk-parallax="target:#slideshow; start:0; end: 100%; opacity: 1,0; y:-100, -800; easing:1">
+			</div>
+		</li>
+	</ul>
+</div>
+
+</div>
+<div class="uk-position-relative" style="z-index:9999; background:var(--white); overflow-x:hidden;">
+	
+	
+<!-- Welcome
+================================================== -->	
+<div class="uk-section uk-section-large uk-section-primary uk-text-contrast uk-text-center">
+	<div class="uk-container">
+		
+		<div class="uk-width-5-6@m uk-align-center">
+			<h1 class="title alt uk-margin-bottom">Luxury Townhomes in Jacksonville, FL</h1>
+			
+			<p class="uk-text-large">Explore the possibilities with Toll Brothers at RiversEdge. Toll Brothers luxury townhomes have the space and first-rate views you’ll want to see every day. On the banks of the St. Johns River, find 3-story floor plans with wonderful personalization options, 2-car garages, optional elevators, rooftop terraces—all within walking distance to the scenic Southbank Riverwalk. Experience your dream lifestyle with convenient access to walking paths, trending restaurants, shopping districts, and outdoor recreation.</p>
+			
+			<p><a href="#modals" class="uk-button uk-button-contrast" uk-scroll>View Models</a></p>
+		</div>
+		
+	</div>
+</div>
+
+
+<div uk-scrollspy="cls: uk-animation-fade; repeat: false">
+	<video id="lazy-video" src="images/riversedge-toll-brothers.mp4" width="1920" height="780" controls playsinline muted uk-video></video>
+</div>
+
+<script>
+	document.addEventListener('DOMContentLoaded', () => {
+		const video = document.getElementById('lazy-video');
+		UIkit.util.on(video.parentElement, 'inview', () => {
+			if (video.paused) {
+				video.play();
+			}
+		});
+	});
+</script>
+
+
+<!-- Content
+================================================== -->
+<div class="uk-section-default uk-section-large uk-position-relative" id="modals">
+	<div class="uk-container">
+		
+		<div class="uk-text-center uk-margin-large-bottom">
+			<h1 class="title">This Is<br />Life on the St. Johns</h1>
+		</div>
+		<p class="uk-text-center uk-text-primary uk-width-3-5@m uk-align-center w600">Discover the luxury and elegance waiting for you at RiversEdge, with stunning townhomes by Toll Brothers. Contact us today to explore these beautifully crafted residences and find your perfect home in this vibrant riverfront community where you can enjoy Life on the St. Johns.</p>
+		<p class="uk-text-center uk-text-primary uk-width-3-5@m uk-align-center w600">
+			Email us at <a href="mailto:FLOnlineSales@TolBrothers.com">FLOnlineSales@TolBrothers.com</a> 
+			or give us a call at <a href="tel:8448717466">844-871-7466</a>.
+		</p>
+		
+		<div class="uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-left" uk-grid>
+			<div class="uk-width-1-3@m">
+				<div class="uk-card uk-card-body uk-card-large uk-card-default">
+					<p class="uk-text-primary uk-text-large">Luxury Residences</p>
+					<p>From 1,800+ square feet to all-access rooftop terraces on every townhome, luxury lives at RiversEdge. You get the best of both worlds—indoor-outdoor living, all while being close to everything downtown Jacksonville has to offer.</p>
+				</div>
+			</div>
+			<div class="uk-width-expand@m uk-flex-first@m">
+				<div class="uk-cover-container">
+					<canvas width="1200" height="425"></canvas>
+					<img src="images/live-photo01.jpg" uk-cover />
+				</div>
+			</div>
+		</div>
+		
+		
+		<div class="uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-right" uk-grid>
+			<div class="uk-width-1-3@m">
+				<div class="uk-card uk-card-body uk-card-large uk-card-default">
+					<p class="uk-text-primary uk-text-large">Waterfront Views</p>
+					<p>What could be better than waking up to the St. Johns River every morning? The ability to take relaxing walks along the river’s edge at any time of day.</p>
+				</div>
+			</div>
+			<div class="uk-width-expand@m">
+				<div class="uk-cover-container">
+					<canvas width="1200" height="425"></canvas>
+					<img src="images/live-photo02.jpg" uk-cover />
+				</div>
+			</div>
+		</div>
+		
+		<div class="uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-left" uk-grid>
+			<div class="uk-width-1-3@m">
+				<div class="uk-card uk-card-body uk-card-large uk-card-default">
+					<p class="uk-text-primary uk-text-large">Walkability</p>
+					<p>Stroll from the Southbank Riverwalk Extension to anywhere you like—the kayak launch, marina,  restaurants, shops, and parks.</p>
+				</div>
+			</div>
+			<div class="uk-width-expand@m uk-flex-first@m">
+				<div class="uk-cover-container">
+					<canvas width="1200" height="425"></canvas>
+					<img src="images/live-photo03.jpg" uk-cover />
+				</div>
+			</div>
+		</div>
+		
+		
+		<div class="uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-right" uk-grid>
+			<div class="uk-width-1-3@m">
+				<div class="uk-card uk-card-body uk-card-large uk-card-default">
+					<p class="uk-text-primary uk-text-large">Community</p>
+					<p>Community is all around you. The neighbors you pass on your walks, the vibrant community events happening in Jacksonville, and the lively atmosphere make RiversEdge an exciting place to live.</p>
+				</div>
+			</div>
+			<div class="uk-width-expand@m">
+				<div class="uk-cover-container">
+					<canvas width="1200" height="425"></canvas>
+					<img src="images/live-photo04.jpg" uk-cover />
+				</div>
+			</div>
+		</div>
+		
+		
+		<div class="uk-flex-middle uk-grid-collapse uk-margin-large-bottom pull-left" uk-grid>
+			<div class="uk-width-1-3@m">
+				<div class="uk-card uk-card-body uk-card-large uk-card-default">
+					<p class="uk-text-primary uk-text-large">Low-Maintenance Living</p>
+					<p>Spend less time on upkeep and more time enjoying your lifestyle. With exterior maintenance handled for you, seamless open-concept floor plans, optional elevators, and private 2-car garages, you can truly focus on what matters most.</p>
+				</div>
+			</div>
+			<div class="uk-width-expand@m uk-flex-first@m">
+				<div class="uk-cover-container">
+					<canvas width="1200" height="425"></canvas>
+					<img src="images/live-photo05.jpg" uk-cover />
+				</div>
+			</div>
+		</div>
+		
+		<p class="uk-text-center"><a href="contact.html" class="uk-button uk-button-secondary">Learn More</a></p>
+		
+	</div>
+</div>
+
+
+<!-- Before Bottom
+================================================== -->
+<div class="uk-grid-collapse uk-flex-bottom footer-grid" uk-grid>
+	<div class="uk-width-1-2@m uk-background-primary">
+		<div class="uk-padding-large uk-flex uk-flex-right">
+			<div class="uk-width-3-5@m">
+				<img src="images/river-logo-bottom.png" class="uk-padding uk-padding-remove-horizontal" />
+
+				<div class="uk-child-width-1-4 uk-grid-small uk-flex-center uk-text-center" uk-grid>
+					<div><a href="https://www.instagram.com/riversedgejax/"><img src="images/insta-logo.png" class="" /></a></div>
+					<div><a href="https://twitter.com/riversedgejax"><img src="images/twitter-logo.png" class="" /></a></div>
+					<div><a href=" https://www.linkedin.com/company/riversedgejax/"><img src="images/linkedin-logo.png" class="" /></a></div>
+					<div><a href="https://www.facebook.com/riversedgejax"><img src="images/facebook-logo.png" class="" /></a></div>
+				</div>
+				<p class="font-secondary uk-text-center" style="font-size:.83em;"><a href="mailto:riversedge@phccap.com" style="color: #fff;">riversedge@phccap.com</a> | <a href="tel:214-389-0810" style="color: #fff;">214-389-0810</a></p>
+			</div>
+		</div>
+	</div>
+
+	<div class="uk-width-1-2@m">
+		<div class="uk-cover-container">
+			<canvas width="1200" height="850"></canvas>
+			<img src="images/map.png" uk-cover />
+		</div>
+	</div>
+</div>
+
+</div>
+
+<!-- Site Bottom
+================================================== -->
+<div class="uk-section-dark uk-section-xsmall uk-text-center font8 uk-position-relative" style="z-index:9999;">
+	<div class="uk-container">
+		
+		Website design and development by <a href="https://frankelagency.com" style="color:#fff;" target="outside">Frankel</a>
+		
+	</div>
+</div>
+
+
+<!-- Mobile Nav
+================================================== -->
+<div id="offcanvas-nav" uk-offcanvas="overlay: true">
+    <div class="uk-offcanvas-bar">
+
+        <ul class="uk-nav uk-nav-default">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="live.html">Live</a></li>
+            <li><a href="parks.html">Parks</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </div>
+</div>
+
+
+
+
+<script type="text/javascript" src="js/scripts.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+RiversEdge Jacksonville - static HTML version
+============================================
+
+Open index.html in a browser to view the site. Each page is a plain .html file.
+
+  index.html       Home
+  live.html        Live (Toll Brothers townhomes)
+  parks.html       The four parks
+  contact.html     Contact form + contact details
+  thank-you.html   Shown after the contact form is submitted
+  Vision-Book.pdf  The Vision Book download (linked from Home, Contact and Thank You)
+
+Notes
+  - All page text came from the WordPress theme templates (plus the live site's
+    cached homepage), so this is the real site copy - nothing is placeholder.
+  - The Vision Book used to be behind a Gravity Forms sign-up form. It is now a
+    direct download button. If you want to collect emails again, connect a form
+    service and put the form back in index.html where the download button is.
+  - Contact form: change action="thank-you.html" on the <form> in contact.html to
+    your form service (e.g. Formspree) so submissions are actually emailed to you.
+  - The header and footer are repeated on every page; use "Replace in Files" to
+    change a link, email or phone number everywhere.
+  - Styles: css/layout-new.css (fixes for this version are at the bottom).
